@@ -1,0 +1,417 @@
+[Script Info]
+Title: English (US)
+Original Script: aniplex  [http://www.crunchyroll.com/user/aniplex]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H82000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H82000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H82000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Top Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H82000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Overlap,Trebuchet MS,24,&H00E0F5F8,&H000000FF,&H003A3A3A,&H822F2F30,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00EAEAEC,&H000000FF,&H00494747,&H82454545,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback Top,Trebuchet MS,24,&H00EAEAEC,&H000000FF,&H00494747,&H82454545,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback Italics,Trebuchet MS,24,&H00EAEAEC,&H000000FF,&H00494747,&H82454545,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:03.48,Default,Text,0000,0000,0000,,{\fad(0,500)\fnTimes New Roman\fs22\b1\fscx90\shad0\blur1\bord1\c&HF1EFED&\pos(320,310)\3c&H1A1716&}19th November (Tuesday) 18:20
+Dialogue: 0,0:00:06.07,0:00:13.07,Default,Text,0000,0000,0000,,{\fad(500,500)\bord0.7\blur0.4\shad0\fs12\pos(320,315)\3c&H111510&}This anime is a work of fiction and has no relation to any actual person or organization. The medical\Nprocedures and equipment used in the show may vary from what is used to treat individual symptoms.
+Dialogue: 0,0:00:16.07,0:00:19.14,Default,Owashi,0000,0000,0000,,We will now vote on it.
+Dialogue: 0,0:00:24.25,0:00:26.26,Default,Text,0000,0000,0000,,{\an7\bord0\shad0\fnArial\fs20\fscx85\c&H070503&\b1\blur0.3\fax-0.38\pos(466.29,363.43)\frz145.6}\h\h\h[Emergency Department Directors Meeting]\N\h\hNovember 19th, 2024 18:00\N\hAgenda: "Abolishing the Department of Investigative Pathology"
+Dialogue: 1,0:00:25.25,0:00:29.52,Default,Owashi,0000,0000,0000,,All in favor of abolishing the Department \Nof Investigative Pathology, raise your hand.
+Dialogue: 0,0:00:37.39,0:00:41.27,Default,Text,0000,0000,0000,,{\fad(0,300)\fnTimes New Roman\fscy180\bord0\shad0\b1\blur0.3\c&H000103&\t(\fscx103\fscy183)\move(320,90,320,87)}Ameku M.D.: Doctor Detective
+Dialogue: 0,0:02:00.02,0:02:03.02,Default,Text,0000,0000,0000,,{\fnArial Black\an8\fax0.07\fs7\blur0.35\bord0\shad0\fay0.035\fscx85\frz352.9\frx3\fry6\4a&H00&\4c&HFEFBEE&\c&HFEFBEE&\3c&HB2988D&\pos(124,99)}Tenikai General Hospital
+Dialogue: 0,0:02:00.02,0:02:03.02,Default,Text,0000,0000,0000,,{\fnTimes New Roman\fs22\b1\fscx90\shad0\blur1\bord1\c&HF1EFED&\pos(320,310)\3c&H1A1716&}18th November (Monday) 08:35
+Dialogue: 0,0:02:03.29,0:02:05.02,Default,Takao,0000,0000,0000,,What's this all about?
+Dialogue: 1,0:02:06.25,0:02:10.14,Default,Owashi,0000,0000,0000,,Maybe you should reflect\N on your own actions.
+Dialogue: 0,0:02:06.52,0:02:08.52,Default,Text,0000,0000,0000,,{\an7\bord0\shad0\fs12\fax0.3\blur0.3\fscx80\c&H555856&\pos(284.57,12)\frz345.9}Subject: [Important] Notice of Emergency Department Directors Meeting (September 18th)
+Dialogue: 0,0:02:06.52,0:02:08.52,Default,Text,0000,0000,0000,,{\an7\bord0\shad0\fs12\fax0.3\blur0.3\fscx80\c&H555856&\frz345.9\pos(352.57,60)}To all hospital department directors
+Dialogue: 0,0:02:06.52,0:02:08.52,Default,Text,0000,0000,0000,,{\an7\bord0\shad0\fs12\fax0.3\blur0.3\fscx80\c&H555856&\frz345.9\pos(419.43,98.86)}This is Ameku (Mazuru) from admin.
+Dialogue: 0,0:02:06.52,0:02:08.52,Default,Text,0000,0000,0000,,{\an7\bord0\shad0\fs12\fax0.3\blur0.3\fscx80\c&H555856&\frz345.9\pos(287.43,83.43)}In accordance to the request of the hospital director, an emergency department directors\N\hmeeting will be held according to the guidelines below.
+Dialogue: 0,0:02:06.52,0:02:08.52,Default,Text,0000,0000,0000,,{\an7\bord0\shad0\fs12\fax0.3\blur0.3\fscx80\c&H555856&\frz345.9\pos(285.86,146.29)}Please make sure to adjust your schedule to attend.
+Dialogue: 0,0:02:06.52,0:02:08.52,Default,Text,0000,0000,0000,,{\an7\bord0\shad0\fs13\fax0.3\blur0.3\fscx80\c&H555856&\frz345.9\pos(452,216)}* Meeting Details\N\h\h\h[Time] November 19th (Tues) at 18:00\N\h\h\h\h[Place] 4F Meeting Room\N\h\h\h\h\h[Agenda] Possible abolishment of \N\h\h\h\h\h\hthe Department of Investigative Pathology.
+Dialogue: 0,0:02:08.52,0:02:10.53,Default,Text,0000,0000,0000,,{\an7\bord0\shad0\fs34\blur0.3\fay0.06\fscx95\c&H271929&\b1\pos(285,52)\fry6}[Place] 4F Meeting Room
+Dialogue: 0,0:02:08.52,0:02:10.53,Default,Text,0000,0000,0000,,{\an7\bord0\shad0\fs32\blur0.3\fscx95\c&H271929&\fay0.01\pos(60,230)\b1\frx0\fry6}[Agenda] Possible abolishment of the \NDepartment of Investigative Pathology.
+Dialogue: 0,0:02:10.80,0:02:14.16,Default,Owashi,0000,0000,0000,,You give patients your diagnosis\Neven when it's not asked for.
+Dialogue: 0,0:02:14.66,0:02:17.91,Default,Owashi,0000,0000,0000,,You examine patients without \Nthe attending physician's permission.
+Dialogue: 0,0:02:17.91,0:02:23.16,Default,Owashi,0000,0000,0000,,You got involved in some bizarre incident\Nthat temporarily shut down the ER.
+Dialogue: 0,0:02:23.69,0:02:28.08,Default,Owashi,0000,0000,0000,,And now, you've created\N an even worse problem.
+Dialogue: 0,0:02:28.08,0:02:29.17,Default,Takao,0000,0000,0000,,What?
+Dialogue: 0,0:02:29.17,0:02:31.80,Default,Owashi,0000,0000,0000,,You're being sued.
+Dialogue: 0,0:02:31.80,0:02:33.30,Default,Takao,0000,0000,0000,,Huh?
+Dialogue: 0,0:02:33.59,0:02:37.68,Default,Mazuru,0000,0000,0000,,We've received a complaint \Nfrom Suzuhara Soichiro's family.
+Dialogue: 0,0:02:37.68,0:02:41.06,Default,Mazuru,0000,0000,0000,,They claim Takao misdiagnosed him.
+Dialogue: 0,0:02:41.98,0:02:44.02,Default,Takao,0000,0000,0000,,I have {\i1}never{\i0} made a misdiagnosis.
+Dialogue: 0,0:02:44.02,0:02:47.81,Default,Owashi,0000,0000,0000,,It doesn't matter if there was \Nactual medical malpractice or not.
+Dialogue: 0,0:02:47.81,0:02:51.53,Default,Owashi,0000,0000,0000,,The mere fact that a lawsuit was filed \Naffects the hospital's credibility.
+Dialogue: 0,0:02:52.91,0:02:56.94,Default,Owashi,0000,0000,0000,,As a core hospital supporting \Nthe medical care in this region,
+Dialogue: 0,0:02:56.94,0:03:00.15,Default,Owashi,0000,0000,0000,,we must take appropriate \Ndisciplinary action.
+Dialogue: 0,0:03:02.93,0:03:07.68,Default,Yu,0000,0000,0000,,Dr. Takao, isn't Suzuhara Soichiro...
+Dialogue: 0,0:03:07.68,0:03:11.52,Default,Takao,0000,0000,0000,,Yeah. The child admitted to \Nthe emergency room back in August.
+Dialogue: 0,0:03:12.43,0:03:14.63,Flashback,Takao,0000,0000,0000,,Hypervitaminosis A.
+Dialogue: 0,0:03:14.63,0:03:17.84,Flashback,Takao,0000,0000,0000,,Stop giving him vitamin A and \Nthe symptoms will clear up quickly.
+Dialogue: 0,0:03:19.01,0:03:21.26,Default,Text,0000,0000,0000,,{\an8\bord0\shad0\fs11\blur0.3\c&H6B483D&\fax-0.31\frz69.87\move(104,264,106,268)\t(\fscx101\fscy101)}Medical\N{\fay-0.02}Notebook\h
+Dialogue: 0,0:03:19.01,0:03:21.26,Default,Text,0000,0000,0000,,{\an7\bord0\shad0\fs14\fax-0.5\fay0.55\fnGeorgia\fscx95\b1\blur0.3\c&HFFFAFE&\t(\fscx96\fscy101)\frz32.98\frx4\fry10\move(262.4,138.13,264.4,140.13)}Blue
+Dialogue: 0,0:03:19.01,0:03:21.26,Default,Text,0000,0000,0000,,{\an7\bord0\shad0\fs16\fax-0.5\fay-0.02\fnGeorgia\fscx95\b1\blur0.3\c&HFFFAFE&\t(\fscx96\fscy101)\frz32.98\frx4\fry10\move(296,133.87,299,135.87)}berries
+Dialogue: 0,0:03:19.01,0:03:21.26,Default,Text,0000,0000,0000,,{\an7\bord0\shad0\fs10\fax-0.5\fay0.55\fnGeorgia\fscx95\b1\blur0.3\c&HFFFAFE&\t(\fscx96\fscy101)\frz32.98\frx4\fry10\move(256,176,258,178)}Strong
+Dialogue: 0,0:03:19.01,0:03:21.26,Default,Text,0000,0000,0000,,{\an7\bord0\shad0\fs10\fax-0.5\fay0.08\fnGeorgia\fscx95\b1\blur0.3\c&HFFFAFE&\t(\fscx96\fscy101)\frz32.98\frx4\fry10\move(290.67,174.2,294.67,176.8)}Flavor
+Dialogue: 0,0:03:19.01,0:03:21.26,Default,Text,0000,0000,0000,,{\an7\bord1.5\shad0\fs6.5\fax-0.4\fay0.55\fnGeorgia\fscx95\b1\blur0.3\c&H5A565B&\t(\fscx96\fscy101)\frx4\fry10\3c&HF8FBFB&\frz28.35\move(159.47,117.33,161.47,119.33)}When you want to refresh a tired brain
+Dialogue: 0,0:03:20.17,0:03:21.26,Flashback,Takao,0000,0000,0000,,Good grief.
+Dialogue: 0,0:03:21.68,0:03:25.52,Flashback,Takao,0000,0000,0000,,I'm amazed a parent would feed their kid \Nso much, it'd make their symptoms that bad.
+Dialogue: 0,0:03:28.89,0:03:33.52,Default,Takao,0000,0000,0000,,He lost consciousness at home last week \Nand is currently in pediatrics.
+Dialogue: 0,0:03:33.52,0:03:35.09,Default,Yu,0000,0000,0000,,He lost consciousness?
+Dialogue: 0,0:03:36.67,0:03:41.93,Default,Kumagawa,0000,0000,0000,,I don't think the hypervitaminosis A \Nwas a misdiagnosis.
+Dialogue: 0,0:03:40.03,0:03:42.53,Default,Text,0000,0000,0000,,{\bord2.6\shad0\an8\fs14\3c&H8C2717&\frz359.1\pos(325.71,140.57)}Tenikai General Hospital
+Dialogue: 0,0:03:40.03,0:03:42.53,Default,Text,0000,0000,0000,,{\bord0\fnArial\shad0\an8\fs9\3c&H8C2717&\frz359.1\c&H1B1E1A&\pos(350,176)}Pediatric Department Director
+Dialogue: 0,0:03:40.03,0:03:42.53,Default,Text,0000,0000,0000,,{\bord0\fnArial\shad0\an8\fs16\3c&H8C2717&\frz359.1\c&H1B1E1A&\pos(358.29,233.71)}Kumakawa Daijiro
+Dialogue: 0,0:03:43.07,0:03:47.56,Default,Kumagawa,0000,0000,0000,,After stopping the supplements, \Nhis vitamin A levels returned to normal.
+Dialogue: 0,0:03:47.56,0:03:51.41,Default,Kumagawa,0000,0000,0000,,The swelling in his extremities went down \Nand his pains and headaches subsided.
+Dialogue: 0,0:03:52.04,0:03:55.30,Default,Kumagawa,0000,0000,0000,,However, his nausea and vertigo \Ncontinues to get worse.
+Dialogue: 0,0:03:55.30,0:04:01.30,Default,Mai,0000,0000,0000,,He's normally energetic, but every few days, \Nhe suffers half a day of dizziness.
+Dialogue: 0,0:04:01.60,0:04:06.21,Default,Mai,0000,0000,0000,,He vomits repeatedly and \Nloses the ability to walk properly.
+Dialogue: 0,0:04:07.29,0:04:10.84,Default,Mai,0000,0000,0000,,If it's a really bad episode,\N his mental awareness drops.
+Dialogue: 0,0:04:10.84,0:04:17.76,Default,Kumagawa,0000,0000,0000,,It seems to be an amplified side effect of the \Ncarbamazepine he takes to prevent seizures,
+Dialogue: 0,0:04:15.07,0:04:18.20,Default,Text,0000,0000,0000,,{\b1\bord0\shad0\blur0.3\fax0.27\fs13\c&H2C2B2D&\frz31.32\pos(111.43,174.29)}Carbamazepine
+Dialogue: 0,0:04:15.07,0:04:18.20,Default,Text,0000,0000,0000,,{\b1\bord0\shad0\blur0.3\fax0.27\fs13\c&H2C2B2D&\frz31.32\pos(28.57,101.71)}Carbamazepine
+Dialogue: 0,0:04:15.07,0:04:18.20,Default,Text,0000,0000,0000,,{\b1\bord0\shad0\blur0.3\fax0.29\fs13\c&H2C2B2D&\pos(142.29,41.14)\frz29.63}Carbamazepine
+Dialogue: 0,0:04:15.07,0:04:18.20,Default,Text,0000,0000,0000,,{\b1\bord0\shad0\blur0.3\fax0.32\fs13\c&H2C2B2D&\frz29.63\pos(225.15,113.71)}Carbamazepine
+Dialogue: 0,0:04:15.07,0:04:18.20,Default,Text,0000,0000,0000,,{\b1\bord0\shad0\blur0.3\fax0.27\fs13\c&H2C2B2D&\pos(199.43,255.43)\frz30.46}Carbamazepine
+Dialogue: 0,0:04:15.07,0:04:18.20,Default,Text,0000,0000,0000,,{\b1\bord0\shad0\blur0.3\fax0.27\fs13\c&H2C2B2D&\frz30.46\pos(315.43,189.14)}Carbamazepine
+Dialogue: 0,0:04:15.07,0:04:18.20,Default,Text,0000,0000,0000,,{\b1\bord0\shad0\blur0.3\fax0.27\fs15\c&H2C2B2D&\frz26.55\pos(500.58,83.43)}Carbamazepine
+Dialogue: 0,0:04:15.07,0:04:18.20,Default,Text,0000,0000,0000,,{\b1\bord0\shad0\blur0.3\fax0.21\fs15\c&H2C2B2D&\pos(600.57,194.29)\frz30.46}Carbamazepine
+Dialogue: 0,0:04:17.76,0:04:20.20,Default,Kumagawa,0000,0000,0000,,but there's no change \Nin his blood concentration.
+Dialogue: 0,0:04:20.20,0:04:24.46,Default,Kumagawa,0000,0000,0000,,We suspected a possible \Nendocrine or nervous system disorder,
+Dialogue: 0,0:04:24.46,0:04:28.43,Default,Kumagawa,0000,0000,0000,,so we did an MRI, an ultrasound, \Nand physiological tests.
+Dialogue: 0,0:04:28.43,0:04:31.96,Default,Kumagawa,0000,0000,0000,,We ran every test we could think of.
+Dialogue: 0,0:04:32.57,0:04:35.68,Default,Takao,0000,0000,0000,,And they turned up nothing abnormal?
+Dialogue: 0,0:04:36.08,0:04:38.47,Default,Yu,0000,0000,0000,,How's the family doing?
+Dialogue: 0,0:04:38.47,0:04:43.80,Default,Mai,0000,0000,0000,,His mother is always by his side \Nduring visiting hours, but...
+Dialogue: 0,0:04:43.80,0:04:44.90,Default,Yu,0000,0000,0000,,But?
+Dialogue: 0,0:04:45.47,0:04:48.17,Default,Mai,0000,0000,0000,,She's pretty overprotective.
+Dialogue: 0,0:04:48.17,0:04:49.48,Default,Yu,0000,0000,0000,,Overprotective?
+Dialogue: 0,0:04:49.48,0:04:55.48,Default,Mai,0000,0000,0000,,Her name's Momoka-san. She always has a lot \Nof detailed demands for the hospital staff.
+Dialogue: 0,0:04:55.48,0:04:59.19,Default,Mai,0000,0000,0000,,I hear it's because \Nshe's an active nurse herself.
+Dialogue: 0,0:04:59.19,0:05:00.79,Default,Yu,0000,0000,0000,,A nurse?
+Dialogue: 0,0:05:00.79,0:05:04.74,Default,Kumagawa,0000,0000,0000,,Well, I'm sure she's just \Nreally worried about her child.
+Dialogue: 0,0:05:05.24,0:05:07.75,Default,Kumagawa,0000,0000,0000,,It seems she's raised him alone.
+Dialogue: 0,0:05:17.86,0:05:20.51,Default,Momoka,0000,0000,0000,,You! What are you doing here?
+Dialogue: 0,0:05:20.51,0:05:22.47,Default,Takao,0000,0000,0000,,I'm here to examine him, of course.
+Dialogue: 0,0:05:22.47,0:05:28.47,Default,Momoka,0000,0000,0000,,Huh? Your misdiagnosis is the \Nwhole reason So-chan is even in here!
+Dialogue: 0,0:05:28.47,0:05:29.68,Default,Momoka,0000,0000,0000,,Get out!
+Dialogue: 0,0:05:29.68,0:05:30.64,Default,Takao,0000,0000,0000,,I refuse.
+Dialogue: 0,0:05:30.64,0:05:32.31,Default,Momoka,0000,0000,0000,,Are you crazy?
+Dialogue: 0,0:05:32.31,0:05:35.59,Default,Momoka,0000,0000,0000,,I'm currently suing you for malpractice!
+Dialogue: 0,0:05:35.59,0:05:36.86,Default,Kumagawa,0000,0000,0000,,You're being sued?
+Dialogue: 0,0:05:37.26,0:05:38.81,Default,Soichiro,0000,0000,0000,,Mom?
+Dialogue: 0,0:05:38.81,0:05:42.00,Default,Momoka,0000,0000,0000,,Oh, So-chan, I'm sorry for waking you.
+Dialogue: 0,0:05:42.00,0:05:43.36,Default,Soichiro,0000,0000,0000,,It's fine.
+Dialogue: 0,0:05:45.26,0:05:47.12,Default,Momoka,0000,0000,0000,,Don't come near my child!
+Dialogue: 0,0:05:47.12,0:05:52.21,Default,Takao,0000,0000,0000,,Listen, what's more important to you:\Nyour kid getting better or suing me?
+Dialogue: 0,0:05:53.20,0:05:57.44,Default,Momoka,0000,0000,0000,,Well, his health is the most \Nimportant thing to me, naturally.
+Dialogue: 0,0:05:57.44,0:05:59.41,Default,Takao,0000,0000,0000,,Then, let me do my examination.
+Dialogue: 0,0:05:59.41,0:06:03.84,Default,Takao,0000,0000,0000,,The fastest way for him to get better \Nis for me to examine him.
+Dialogue: 0,0:06:03.84,0:06:05.80,Default,Momoka,0000,0000,0000,,I don't trust you.
+Dialogue: 0,0:06:05.80,0:06:09.35,Default,Takao,0000,0000,0000,,I don't care if you sue me or not.
+Dialogue: 0,0:06:09.35,0:06:13.86,Default,Takao,0000,0000,0000,,Either way, I'm going to examine \NSuzuhara Soichiro and give my diagnosis.
+Dialogue: 0,0:06:14.19,0:06:16.65,Default,Takao,0000,0000,0000,,That's my job.
+Dialogue: 0,0:06:25.35,0:06:27.01,Default,Takao,0000,0000,0000,,I'm starting the examination.
+Dialogue: 0,0:06:49.99,0:06:51.60,Default,Kumagawa,0000,0000,0000,,Figure anything out?
+Dialogue: 0,0:06:51.60,0:06:53.35,Default,Takao,0000,0000,0000,,Yeah, I have.
+Dialogue: 0,0:06:54.38,0:06:56.09,Default,Takao,0000,0000,0000,,I can find no abnormalities.
+Dialogue: 0,0:06:56.09,0:06:59.36,Default,Momoka,0000,0000,0000,,What the heck? That's just admitting\N you don't know what's wrong!
+Dialogue: 0,0:06:59.36,0:07:05.25,Default,Takao,0000,0000,0000,,You're wrong. Nothing's abnormal about \Nhis health when he isn't experiencing a flare-up.
+Dialogue: 0,0:07:05.25,0:07:07.79,Default,Takao,0000,0000,0000,,That in itself is very valuable information.
+Dialogue: 0,0:07:09.42,0:07:12.98,Default,Takao,0000,0000,0000,,And in cases like these, \Nit's often because...
+Dialogue: 0,0:07:16.38,0:07:17.37,Default,Kumagawa,0000,0000,0000,,Taka-chan?
+Dialogue: 0,0:07:17.37,0:07:19.54,Default,Yu,0000,0000,0000,,Hey, what are you doing?
+Dialogue: 0,0:07:22.03,0:07:24.50,Default,Takao,0000,0000,0000,,Did you bring this in with you?
+Dialogue: 0,0:07:24.89,0:07:27.73,Default,Momoka,0000,0000,0000,,That's right. I have him drink one every day.
+Dialogue: 0,0:07:27.73,0:07:30.40,Default,Momoka,0000,0000,0000,,I got permission from the hospital.
+Dialogue: 0,0:07:32.97,0:07:33.97,Default,Takao,0000,0000,0000,,Kotori.
+Dialogue: 0,0:07:34.48,0:07:36.45,Default,Takao,0000,0000,0000,,Grab all the juice.
+Dialogue: 0,0:07:36.45,0:07:37.48,Default,Yu,0000,0000,0000,,Huh?
+Dialogue: 0,0:07:37.48,0:07:38.58,Default,Takao,0000,0000,0000,,Hurry it up.
+Dialogue: 0,0:07:38.58,0:07:40.14,Top,Yu,0000,0000,0000,,O-Okay.
+Dialogue: 0,0:07:38.58,0:07:40.55,Default,Momoka,0000,0000,0000,,Wait, what's the meaning of this?
+Dialogue: 0,0:07:40.55,0:07:44.24,Default,Takao,0000,0000,0000,,We'll get the university's forensic lab\N to examine the contents.
+Dialogue: 0,0:07:44.24,0:07:45.11,Default,Momoka,0000,0000,0000,,What?
+Dialogue: 0,0:07:45.69,0:07:50.99,Default,Takao,0000,0000,0000,,His physical exam and test data show no \Nabnormalities, but he gets regular flare-ups.
+Dialogue: 0,0:07:50.99,0:07:55.12,Default,Takao,0000,0000,0000,,There's a possibility \Na substance is poisoning him.
+Dialogue: 0,0:07:55.12,0:07:56.33,Default,Momoka,0000,0000,0000,,Poison?
+Dialogue: 0,0:07:57.26,0:08:00.54,Default,Momoka,0000,0000,0000,,Are you trying to imply I've been \Nfeeding my own child {\i1}poison{\i0}?!
+Dialogue: 0,0:08:00.54,0:08:03.99,Default,Takao,0000,0000,0000,,It's obvious to all that \Nyou care deeply for your son.
+Dialogue: 0,0:08:04.72,0:08:09.64,Default,Takao,0000,0000,0000,,Kuma did all the tests he could think of, \Neliminating all possible diseases and disorders.
+Dialogue: 0,0:08:09.64,0:08:13.39,Default,Takao,0000,0000,0000,,The only thing left is the possibility\N that he's being poisoned.
+Dialogue: 0,0:08:13.66,0:08:16.70,Default,Takao,0000,0000,0000,,What he consumes while \Nin hospital is severely limited.
+Dialogue: 0,0:08:16.70,0:08:21.51,Default,Takao,0000,0000,0000,,It's impossible for the hospital food to be \Npoisoned with something in regular intervals.
+Dialogue: 0,0:08:22.19,0:08:28.31,Default,Takao,0000,0000,0000,,So the only other possibility is that something\N in this juice is affecting him like poison.
+Dialogue: 0,0:08:29.40,0:08:34.89,Default,Yu,0000,0000,0000,,Looking at the ingredients, there doesn't \Nseem to be anything that could poison him.
+Dialogue: 0,0:08:34.89,0:08:37.91,Default,Takao,0000,0000,0000,,There's no guarantee what's in it\Nmatches the ingredients listed.
+Dialogue: 0,0:08:37.91,0:08:40.88,Default,Takao,0000,0000,0000,,So we'll get forensics to take a look.
+Dialogue: 0,0:08:42.42,0:08:45.42,Default,Text,0000,0000,0000,,{\fnArial Black\an8\fax0.07\fs6\blur0.35\bord0\shad0\fay0.035\fscx85\frz351.9\frx3\fry6\4a&H00&\4c&HFEFBEE&\c&HFEFBEE&\3c&HB2988D&\pos(197,65.4)}Tenikai General Hospital
+Dialogue: 0,0:08:42.42,0:08:45.42,Default,Text,0000,0000,0000,,{\fnTimes New Roman\fs22\b1\fscx90\shad0\blur1\bord1\\c&HF1EFED&\pos(320,310)\3c&H1A1716&}19th November (Tuesday) 09:15
+Dialogue: 0,0:08:45.42,0:08:46.92,Default,Text,0000,0000,0000,,{\pos(151,170)\fax-0.06\bord0\shad0\b1\blur0.3\fs12\frz68.83}Call
+Dialogue: 0,0:08:45.75,0:08:46.92,Top,Mai,0000,0000,0000,,Fetch the emesis basin.
+Dialogue: 0,0:08:45.75,0:08:48.80,Default,Momoka,0000,0000,0000,,So-chan! So-chan! Hang in there!
+Dialogue: 0,0:08:46.92,0:08:47.67,Top,Nurse D,0000,0000,0000,,Right.
+Dialogue: 0,0:08:47.67,0:08:49.89,Top,Mai,0000,0000,0000,,So-chan, are you having problems breathing?
+Dialogue: 0,0:08:49.89,0:08:51.37,Default,Momoka,0000,0000,0000,,So-chan! Save him!
+Dialogue: 0,0:08:49.89,0:08:51.37,Top,Nurse D,0000,0000,0000,,I have the suction prepared.
+Dialogue: 0,0:08:51.37,0:08:52.93,Top,Mai,0000,0000,0000,,Get the oxygen, just in case.
+Dialogue: 0,0:08:51.78,0:08:54.85,Default,Momoka,0000,0000,0000,,So-chan! So-chan! So-chan!
+Dialogue: 0,0:08:52.93,0:08:54.85,Top,Nurse D,0000,0000,0000,,Yes. Should we put in a line?
+Dialogue: 0,0:08:54.85,0:08:55.68,Top,Mai,0000,0000,0000,,Please.
+Dialogue: 0,0:08:55.68,0:08:57.62,Top,Nurse E,0000,0000,0000,,Ma'am, please calm down.
+Dialogue: 0,0:08:55.68,0:08:58.39,Default,Momoka,0000,0000,0000,,So-chan! Hang in there! \NHurry up and save him!
+Dialogue: 0,0:08:58.93,0:09:01.91,Default,Takao,0000,0000,0000,,I see. Is he stable now?
+Dialogue: 0,0:09:01.91,0:09:03.12,Italics,Kumagawa,0000,0000,0000,,Yeah.
+Dialogue: 0,0:09:03.12,0:09:06.40,Italics,Kumagawa,0000,0000,0000,,Also, he drank some more of that juice.
+Dialogue: 0,0:09:06.40,0:09:07.65,Default,Takao,0000,0000,0000,,What?
+Dialogue: 0,0:09:07.65,0:09:10.90,Default,Takao,0000,0000,0000,,We grabbed them all. How did he have juice?
+Dialogue: 0,0:09:10.90,0:09:17.16,Default,Text,0000,0000,0000,,{\an7\bord0\shad0\fs10\c&H7D796E&\fax0.2\pos(204,45)\frz25.58}Pediatric Department\N\hExtension 01
+Dialogue: 0,0:09:10.90,0:09:17.16,Default,Text,0000,0000,0000,,{\an7\bord0\shad0\fs10\c&H7D796E&\fax0.2\frz25.58\pos(270.29,73.14)}Connected
+Dialogue: 0,0:09:11.37,0:09:13.99,Italics,Kumagawa,0000,0000,0000,,His mother brought it in this morning.
+Dialogue: 0,0:09:13.99,0:09:17.16,Italics,Kumagawa,0000,0000,0000,,She wanted him to drink it\Nwith his breakfast, no matter what.
+Dialogue: 0,0:09:18.79,0:09:21.80,Default,Takao,0000,0000,0000,,So that juice must be to blame after all.
+Dialogue: 0,0:09:23.68,0:09:24.77,Default,Takao,0000,0000,0000,,It's here.
+Dialogue: 0,0:09:25.58,0:09:27.67,Default,Takao,0000,0000,0000,,Hold on a second.
+Dialogue: 0,0:09:33.68,0:09:35.01,Default,Takao,0000,0000,0000,,Huh?
+Dialogue: 0,0:09:36.14,0:09:37.52,Default,Yu,0000,0000,0000,,Dr. Takao?
+Dialogue: 0,0:09:39.44,0:09:44.96,Default,Takao,0000,0000,0000,,There's nothing wrong with the juice...
+Dialogue: 0,0:09:59.90,0:10:01.14,Default,Yu,0000,0000,0000,,Thanks.
+Dialogue: 0,0:10:03.85,0:10:05.88,Default,Mai,0000,0000,0000,,This is still wrong.
+Dialogue: 0,0:10:06.26,0:10:11.38,Default,Mai,0000,0000,0000,,I can't believe Dr. Takao's being sued and\N Investigative Pathology is being shut down.
+Dialogue: 0,0:10:11.81,0:10:16.11,Default,Mai,0000,0000,0000,,There are so many cases \Nonly Dr. Takao can solve.
+Dialogue: 0,0:10:16.55,0:10:20.56,Default,Takao,0000,0000,0000,,My uncle wants to turn me \Ninto a convenient pawn.
+Dialogue: 0,0:10:21.83,0:10:26.48,Default,Takao,0000,0000,0000,,He's trying to take away the place \NI can freely examine patients,
+Dialogue: 0,0:10:26.48,0:10:29.86,Default,Takao,0000,0000,0000,,so I'll obediently only examine patients \Nother departments ask me to.
+Dialogue: 0,0:10:30.49,0:10:32.86,Default,Mai,0000,0000,0000,,What will happen to you, Dr. Kotori?
+Dialogue: 0,0:10:34.38,0:10:40.64,Default,Yu,0000,0000,0000,,I'm from the university hospital, \Nso I'll have to go back.
+Dialogue: 0,0:10:41.12,0:10:42.81,Default,Mai,0000,0000,0000,,No way.
+Dialogue: 0,0:10:43.42,0:10:45.62,Default,Takao,0000,0000,0000,,Damn it. What in the world is going on?
+Dialogue: 0,0:10:46.01,0:10:48.13,Default,Takao,0000,0000,0000,,It {\i1}has{\i0} to be poisoning!
+Dialogue: 0,0:10:48.13,0:10:52.67,Default,Takao,0000,0000,0000,,It all slots into place if the juice has\Nsome ingredient that's harmful to him.
+Dialogue: 0,0:10:53.91,0:10:58.18,Default,Takao,0000,0000,0000,,Any answer is fine. What have you \Nnoticed about Suzuhara Soichiro?
+Dialogue: 0,0:10:59.36,0:11:00.85,Default,Mai,0000,0000,0000,,Um...
+Dialogue: 0,0:11:01.49,0:11:04.71,Default,Yu,0000,0000,0000,,Maybe it's actually some kind of allergy?
+Dialogue: 0,0:11:04.71,0:11:09.71,Default,Mai,0000,0000,0000,,So-chan doesn't have any food allergies. \NThough he says he doesn't like fruit much.
+Dialogue: 0,0:11:09.71,0:11:12.61,Default,Takao,0000,0000,0000,,Kuma would never miss something \Nas simple as an allergy.
+Dialogue: 0,0:11:12.61,0:11:14.44,Default,Takao,0000,0000,0000,,Get yourself a working brain, idiot.
+Dialogue: 0,0:11:14.44,0:11:17.69,Default,Yu,0000,0000,0000,,Y-You don't have to go {\i1}that{\i0} far.
+Dialogue: 0,0:11:17.69,0:11:19.97,Default,Takao,0000,0000,0000,,Give me more {\i1}plausible{\i0} ideas.
+Dialogue: 0,0:11:19.97,0:11:21.87,Default,Takao,0000,0000,0000,,Did you actually learn\N anything here?!
+Dialogue: 0,0:11:22.80,0:11:25.50,Default,Mai,0000,0000,0000,,U-Um, let's all calm down.
+Dialogue: 0,0:11:26.92,0:11:28.00,Default,Mazuru,0000,0000,0000,,Takao.
+Dialogue: 0,0:11:28.50,0:11:30.54,Default,Mazuru,0000,0000,0000,,It's almost time for the meeting.
+Dialogue: 0,0:11:30.54,0:11:33.30,Default,Takao,0000,0000,0000,,Just a little longer. \NLet me think a little longer—
+Dialogue: 0,0:11:33.30,0:11:34.55,Default,Mazuru,0000,0000,0000,,No.
+Dialogue: 0,0:11:34.55,0:11:39.69,Default,Mazuru,0000,0000,0000,,If you don't attend, the Investigative Pathology \NDepartment will definitely be shut down.
+Dialogue: 0,0:11:43.12,0:11:46.96,Default,Mazuru,0000,0000,0000,,Takao. Let's go apologize \Nto Suzuhara Momoka-san.
+Dialogue: 0,0:11:47.83,0:11:49.31,Default,Takao,0000,0000,0000,,Sis...
+Dialogue: 0,0:11:49.31,0:11:52.19,Default,Mazuru,0000,0000,0000,,If she's willing to withdraw \Nher complaint with an apology...
+Dialogue: 0,0:11:54.91,0:11:56.68,Default,Takao,0000,0000,0000,,I won't apologize.
+Dialogue: 0,0:11:57.10,0:11:59.70,Default,Takao,0000,0000,0000,,It doesn't make sense.
+Dialogue: 0,0:12:00.23,0:12:02.43,Default,Takao,0000,0000,0000,,The logic is flawed.
+Dialogue: 0,0:12:04.45,0:12:09.51,Default,Takao,0000,0000,0000,,I can't read the feelings of others \Nor the mood in a room.
+Dialogue: 0,0:12:10.70,0:12:13.12,Default,Takao,0000,0000,0000,,That's why I make up for it with logic.
+Dialogue: 0,0:12:13.69,0:12:19.22,Default,Takao,0000,0000,0000,,Going against logic is \Nlike going against myself.
+Dialogue: 0,0:12:21.50,0:12:22.85,Default,Mazuru,0000,0000,0000,,You're right.
+Dialogue: 0,0:12:23.50,0:12:25.31,Default,Mazuru,0000,0000,0000,,I'm sorry, Takao.
+Dialogue: 0,0:12:27.04,0:12:29.62,Default,Takao,0000,0000,0000,,Sorry, Sis.
+Dialogue: 0,0:12:33.94,0:12:35.20,Default,Takao,0000,0000,0000,,I'm off.
+Dialogue: 0,0:12:43.79,0:12:45.25,Default,Takao,0000,0000,0000,,Fruit?
+Dialogue: 0,0:12:46.97,0:12:48.08,Default,Yu,0000,0000,0000,,Dr. Takao?
+Dialogue: 0,0:12:48.08,0:12:48.99,Default,Takao,0000,0000,0000,,Mai.
+Dialogue: 0,0:12:48.99,0:12:50.05,Default,Mai,0000,0000,0000,,Y-Yes?
+Dialogue: 0,0:12:50.05,0:12:53.47,Default,Takao,0000,0000,0000,,Did Suzuhara Soichiro tell you \N{\i1}why{\i0} he didn't like fruit?
+Dialogue: 0,0:12:53.47,0:12:54.80,Default,Mai,0000,0000,0000,,Um...
+Dialogue: 0,0:12:54.80,0:12:57.89,Default,Mai,0000,0000,0000,,He says the fruit tastes bitter sometimes.
+Dialogue: 0,0:12:57.89,0:12:59.27,Default,Takao,0000,0000,0000,,Bitter?
+Dialogue: 0,0:13:02.18,0:13:04.91,Flashback,Mai,0000,0000,0000,,{\fad(300,300)\pos(208,86.86)}But every few days, \Nhe suffers half a day of dizziness.
+Dialogue: 0,0:13:04.91,0:13:06.67,Flashback,Takao,0000,0000,0000,,{\fad(300,300)\pos(466.86,192.57)}Hypervitaminosis A.
+Dialogue: 0,0:13:06.67,0:13:09.21,Flashback,Takao,0000,0000,0000,,{\fad(300,300)\pos(221.14,296.57)}He lost consciousness at home.
+Dialogue: 0,0:13:06.67,0:13:10.44,Flashback,Kumagawa,0000,0000,0000,,{\fad(300,300)\pos(244.57,114.29)}The carbamazepine\Nhe takes to prevent seizures.
+Dialogue: 0,0:13:09.21,0:13:11.14,Flashback,Mai,0000,0000,0000,,{\fad(300,300)\pos(482.86,254.86)}Though he says he doesn't\N like fruit much.
+Dialogue: 0,0:13:10.10,0:13:12.15,Flashback,Mai,0000,0000,0000,,{\fad(300,300)\pos(184.57,292)}He says the fruit tastes \Nbitter sometimes.
+Dialogue: 0,0:13:22.07,0:13:25.24,Default,Takao,0000,0000,0000,,Suzuhara Soichiro's life is in danger.
+Dialogue: 0,0:13:25.24,0:13:26.16,Default,Yu/Mai,0000,0000,0000,,Huh?
+Dialogue: 0,0:13:28.23,0:13:29.41,Default,Takao,0000,0000,0000,,This mystery...
+Dialogue: 0,0:13:30.83,0:13:33.26,Default,Takao,0000,0000,0000,,I'll deliver my diagnosis for it.
+Dialogue: 0,0:13:34.04,0:13:37.05,Default,Text,0000,0000,0000,,{\fnTimes New Roman\fscy180\bord0\shad0\fs18\b1\blur0.3\c&H000103&\pos(174.86,42.29)}Ameku M.D.: Doctor Detective
+Dialogue: 0,0:13:37.05,0:13:40.59,Default,Text,0000,0000,0000,,{\fnTimes New Roman\fs22\b1\fscx90\shad0\blur1\bord1\c&HF1EFED&\pos(320,310)\3c&H1A1716&}19th November (Tuesday) 18:18
+Dialogue: 0,0:13:39.13,0:13:46.38,Top,Owashi,0000,0000,0000,,Tenikai General Hospital needs to show society\Nit's taken proper responsibilty.
+Dialogue: 0,0:13:53.36,0:13:55.20,Default,,0000,0000,0000,,We will now vote on it.
+Dialogue: 0,0:13:55.61,0:13:57.86,Default,Text,0000,0000,0000,,{\an7\bord0\shad0\fnArial\fs20\fscx85\c&H070503&\b1\blur0.3\fax-0.38\pos(466.29,363.43)\frz145.6}\h\h\h[Emergency Department Directors Meeting]\N\h\hNovember 19th, 2024 18:00\N\hAgenda: "Abolishing the Department of Investigative Pathology"
+Dialogue: 0,0:13:56.56,0:14:01.15,Default,Owashi,0000,0000,0000,,All in favor of abolishing the Department \Nof Investigative Pathology, raise your hand.
+Dialogue: 0,0:14:01.15,0:14:03.08,Default,Takao,0000,0000,0000,,Are you sure, Uncle?
+Dialogue: 0,0:14:04.20,0:14:10.33,Default,Takao,0000,0000,0000,,I wonder how the public will see us if we shut\N the Investigative Pathology Department.
+Dialogue: 0,0:14:10.75,0:14:14.58,Default,Takao,0000,0000,0000,,Will they see us as a clean hospital \Nthat got rid of a problematic department?
+Dialogue: 0,0:14:14.58,0:14:19.62,Default,Takao,0000,0000,0000,,Or will they see us as fools \Nwho succumbed to an unjust lawsuit?
+Dialogue: 0,0:14:20.05,0:14:22.65,Default,Owashi,0000,0000,0000,,Unjust lawsuit?
+Dialogue: 0,0:14:22.65,0:14:24.10,Default,Takao,0000,0000,0000,,Yeah, that's right.
+Dialogue: 0,0:14:24.10,0:14:28.72,Default,Takao,0000,0000,0000,,I would never have given \Na wrong diagnosis. I'm a genius.
+Dialogue: 0,0:14:28.72,0:14:30.00,Default,Members,0000,0000,0000,,There it is.
+Dialogue: 0,0:14:30.00,0:14:31.61,Default,Members,0000,0000,0000,,She never changes.
+Dialogue: 0,0:14:31.61,0:14:33.84,Default,Members,0000,0000,0000,,On what grounds does she—
+Dialogue: 0,0:14:39.00,0:14:40.60,Default,Momoka,0000,0000,0000,,Hold up!
+Dialogue: 0,0:14:45.70,0:14:47.86,Default,Takao,0000,0000,0000,,Great job, you two.
+Dialogue: 0,0:14:49.17,0:14:51.79,Default,Owashi,0000,0000,0000,,Takao, what is the meaning of this?
+Dialogue: 0,0:14:52.14,0:14:56.41,Default,Takao,0000,0000,0000,,I asked them to bring these here.
+Dialogue: 0,0:14:58.29,0:14:59.98,Default,Kumagawa,0000,0000,0000,,That juice...
+Dialogue: 0,0:15:00.42,0:15:04.07,Default,Takao,0000,0000,0000,,Although I didn't expect them \Nto bring her along, too.
+Dialogue: 0,0:15:04.07,0:15:07.55,Default,Takao,0000,0000,0000,,Let me introduce you all. \NThis woman is Suzuhara Momoka.
+Dialogue: 0,0:15:07.55,0:15:10.31,Default,Takao,0000,0000,0000,,She's the one who's currently suing me.
+Dialogue: 0,0:15:11.46,0:15:14.83,Default,Takao,0000,0000,0000,,And now, I will get her \Nto retract her complaint.
+Dialogue: 0,0:15:14.83,0:15:18.31,Default,Momoka,0000,0000,0000,,You must be joking! \NI'm not retracting my complaint!
+Dialogue: 0,0:15:18.72,0:15:22.78,Default,Takao,0000,0000,0000,,I will now explain what is happening \Ninside Suzuhara Soichiro's body.
+Dialogue: 0,0:15:23.95,0:15:25.90,Default,Takao,0000,0000,0000,,Not a bad deal, right?
+Dialogue: 0,0:15:26.81,0:15:30.89,Default,Takao,0000,0000,0000,,If I succeed, your son will get better.
+Dialogue: 0,0:15:31.70,0:15:36.51,Default,Takao,0000,0000,0000,,If I fail, I'll fall to my knees and beg for \Nyour forgiveness right here and now.
+Dialogue: 0,0:15:38.91,0:15:41.53,Default,Takao,0000,0000,0000,,Okay, it's showtime!
+Dialogue: 0,0:15:46.23,0:15:50.39,Default,Takao,0000,0000,0000,,The key to this case was the juice, after all.
+Dialogue: 0,0:15:50.39,0:15:54.01,Default,Takao,0000,0000,0000,,Suzuhara Soichiro is currently\Nbeing treated in our pediatric ward.
+Dialogue: 0,0:15:54.40,0:15:58.61,Default,Takao,0000,0000,0000,,That means he only ingests the food \Nprovided by the hospital and this juice.
+Dialogue: 0,0:15:58.61,0:16:05.19,Default,Takao,0000,0000,0000,,Even so, he shows signs and symptoms \Nof being poisoned at regular intervals.
+Dialogue: 0,0:16:05.19,0:16:11.70,Default,Takao,0000,0000,0000,,We checked out the juice,\Nand found no harmful ingredients inside.
+Dialogue: 0,0:16:12.13,0:16:13.13,Default,Takao,0000,0000,0000,,However...
+Dialogue: 0,0:16:15.08,0:16:18.87,Default,Takao,0000,0000,0000,,Kotori, drink this pineapple juice for me.
+Dialogue: 0,0:16:18.87,0:16:19.87,Default,Yu,0000,0000,0000,,Huh?
+Dialogue: 0,0:16:26.95,0:16:28.10,Default,Yu,0000,0000,0000,,So bitter.
+Dialogue: 0,0:16:28.10,0:16:28.97,Default,Mai,0000,0000,0000,,Bitter?
+Dialogue: 0,0:16:28.97,0:16:30.71,Default,Yu,0000,0000,0000,,This isn't pineapple juice.
+Dialogue: 0,0:16:31.67,0:16:35.18,Default,Takao,0000,0000,0000,,That bitter flavor is \Ngrapefruit juice, right?
+Dialogue: 0,0:16:35.18,0:16:37.70,Default,Yu,0000,0000,0000,,Yeah. That's it.
+Dialogue: 0,0:16:39.00,0:16:40.57,Default,Yu,0000,0000,0000,,It's grapefruit?
+Dialogue: 0,0:16:41.15,0:16:43.15,Default,Kumagawa,0000,0000,0000,,Grapefruit?
+Dialogue: 0,0:16:48.93,0:16:50.31,Default,Takao,0000,0000,0000,,That's right.
+Dialogue: 0,0:16:50.74,0:16:55.12,Default,Text,0000,0000,0000,,{\b1\bord0\shad0\blur0.3\fax0.27\fs13\c&H2C2B2D&\frz31.32\pos(111.43,174.29)}Carbamazepine
+Dialogue: 0,0:16:50.74,0:16:55.12,Default,Text,0000,0000,0000,,{\b1\bord0\shad0\blur0.3\fax0.27\fs13\c&H2C2B2D&\frz31.32\pos(28.57,101.71)}Carbamazepine
+Dialogue: 0,0:16:50.74,0:16:55.12,Default,Text,0000,0000,0000,,{\b1\bord0\shad0\blur0.3\fax0.29\fs13\c&H2C2B2D&\pos(142.29,41.14)\frz29.63}Carbamazepine
+Dialogue: 0,0:16:50.74,0:16:55.12,Default,Text,0000,0000,0000,,{\b1\bord0\shad0\blur0.3\fax0.32\fs13\c&H2C2B2D&\frz29.63\pos(225.15,113.71)}Carbamazepine
+Dialogue: 0,0:16:50.74,0:16:55.12,Default,Text,0000,0000,0000,,{\b1\bord0\shad0\blur0.3\fax0.27\fs13\c&H2C2B2D&\pos(199.43,255.43)\frz30.46}Carbamazepine
+Dialogue: 0,0:16:50.74,0:16:55.12,Default,Text,0000,0000,0000,,{\b1\bord0\shad0\blur0.3\fax0.27\fs13\c&H2C2B2D&\frz30.46\pos(315.43,189.14)}Carbamazepine
+Dialogue: 0,0:16:50.74,0:16:55.12,Default,Text,0000,0000,0000,,{\b1\bord0\shad0\blur0.3\fax0.27\fs15\c&H2C2B2D&\frz26.55\pos(500.58,83.43)}Carbamazepine
+Dialogue: 0,0:16:50.74,0:16:55.12,Default,Text,0000,0000,0000,,{\b1\bord0\shad0\blur0.3\fax0.21\fs15\c&H2C2B2D&\pos(600.57,194.29)\frz30.46}Carbamazepine
+Dialogue: 0,0:16:51.16,0:16:56.88,Default,Takao,0000,0000,0000,,Suzuhara Soichiro currently takes \Ncarbamazepine to prevent seizures.
+Dialogue: 0,0:16:56.88,0:17:02.73,Default,Takao,0000,0000,0000,,Any nurse or doctor would know \Nthe flavonoids in grapefruit
+Dialogue: 0,0:17:02.73,0:17:09.01,Default,Takao,0000,0000,0000,,inhibit the CYP3A4 enzyme used to \Nmetabolize carbamazepine for several hours.
+Dialogue: 0,0:17:09.38,0:17:12.06,Default,Takao,0000,0000,0000,,Due to this, the carbamazepine \Ncan't be metabolized,
+Dialogue: 0,0:17:12.06,0:17:14.87,Default,Takao,0000,0000,0000,,sharply but temporarily increasing\Nhis blood concentration,
+Dialogue: 0,0:17:14.87,0:17:17.52,Default,Takao,0000,0000,0000,,and manifesting as \Nthe symptoms of a drug overdose.
+Dialogue: 0,0:17:17.52,0:17:20.11,Default,Yu,0000,0000,0000,,H-Hold on a second.
+Dialogue: 0,0:17:20.11,0:17:23.45,Default,Yu,0000,0000,0000,,That might solve the mystery \Nof Soichiro-kun's symptoms, but...
+Dialogue: 0,0:17:23.45,0:17:27.40,Default,Mai,0000,0000,0000,,Why does that carton \Nhave grapefruit juice in it?
+Dialogue: 0,0:17:27.40,0:17:31.22,Default,Takao,0000,0000,0000,,Good question. We now get \Nto the heart of this mystery.
+Dialogue: 0,0:17:32.99,0:17:35.41,Default,Takao,0000,0000,0000,,Take a closer look at \Nthe folded area at the top.
+Dialogue: 0,0:17:38.83,0:17:40.45,Default,Yu,0000,0000,0000,,There's a small hole.
+Dialogue: 0,0:17:40.45,0:17:43.81,Default,Takao,0000,0000,0000,,It's a hole made by a syringe.
+Dialogue: 0,0:17:43.81,0:17:46.04,Default,Takao,0000,0000,0000,,The culprit swapped out \Nthe carton's contents.
+Dialogue: 0,0:17:46.04,0:17:47.09,Default,Yu/Mai,0000,0000,0000,,What?
+Dialogue: 0,0:17:47.09,0:17:48.51,Default,Kumagawa,0000,0000,0000,,"Culprit"?
+Dialogue: 0,0:17:50.81,0:17:52.48,Default,Yu,0000,0000,0000,,Who in the world...
+Dialogue: 0,0:17:52.48,0:17:55.93,Default,Takao,0000,0000,0000,,Suzuhara Soichiro was suffering \Nfrom symptoms of poisoning.
+Dialogue: 0,0:17:56.22,0:17:58.82,Default,Takao,0000,0000,0000,,The symptoms always \Nappeared in the morning,
+Dialogue: 0,0:17:58.82,0:18:01.06,Default,Takao,0000,0000,0000,,and the medicine was \Nadministered by nurses.
+Dialogue: 0,0:18:01.06,0:18:03.02,Default,Yu,0000,0000,0000,,Are you saying one of the nurses did it?
+Dialogue: 0,0:18:03.02,0:18:04.18,Default,Takao,0000,0000,0000,,No.
+Dialogue: 0,0:18:04.18,0:18:05.98,Default,Takao,0000,0000,0000,,I checked the shift records.
+Dialogue: 0,0:18:05.98,0:18:09.78,Default,Takao,0000,0000,0000,,No nurse was on duty all the days \Nthe symptoms manifested.
+Dialogue: 0,0:18:09.78,0:18:12.59,Default,Takao,0000,0000,0000,,Plus, the symptoms started \Nbefore he was hospitalized,
+Dialogue: 0,0:18:12.59,0:18:14.97,Default,Takao,0000,0000,0000,,so it's unlikely to be \Nanyone at this hospital.
+Dialogue: 0,0:18:16.64,0:18:19.16,Default,Takao,0000,0000,0000,,It's someone who knows the \Nside effects of carbamazepine,
+Dialogue: 0,0:18:19.16,0:18:23.66,Default,Takao,0000,0000,0000,,and knows when Suzuhara Soichiro \Ntakes his medicine.
+Dialogue: 0,0:18:25.49,0:18:28.23,Default,Takao,0000,0000,0000,,You're the culprit.
+Dialogue: 0,0:18:29.42,0:18:31.42,Default,Takao,0000,0000,0000,,Suzuhara Momoka.
+Dialogue: 0,0:18:31.42,0:18:32.30,Default,Momoka,0000,0000,0000,,Huh?
+Dialogue: 0,0:18:32.92,0:18:34.83,Default,Mai,0000,0000,0000,,Wait. What?
+Dialogue: 0,0:18:35.66,0:18:37.44,Default,Yu,0000,0000,0000,,His mother?
+Dialogue: 0,0:18:37.44,0:18:39.19,Default,Kumagawa,0000,0000,0000,,What's going on?
+Dialogue: 0,0:18:39.82,0:18:41.73,Default,Momoka,0000,0000,0000,,{\i1}I'm{\i0} the culprit?
+Dialogue: 0,0:18:41.73,0:18:43.94,Default,Momoka,0000,0000,0000,,I've heard all I'll take from you!
+Dialogue: 0,0:18:43.94,0:18:47.30,Default,Takao,0000,0000,0000,,Suzuhara Momoka has an illness.
+Dialogue: 0,0:18:47.30,0:18:51.48,Default,Takao,0000,0000,0000,,A serious one that \Nthreatens her own son's life.
+Dialogue: 0,0:18:51.48,0:18:55.49,Default,Momoka,0000,0000,0000,,What? I'm sick? What in the \Nworld are you talking about?!
+Dialogue: 0,0:18:55.49,0:18:59.74,Default,Takao,0000,0000,0000,,You have Munchausen syndrome by Proxy.
+Dialogue: 0,0:19:02.54,0:19:06.79,Default,Takao,0000,0000,0000,,Patients with this mental disorder \Nwill often mistreat their child in secret
+Dialogue: 0,0:19:06.79,0:19:10.95,Default,Takao,0000,0000,0000,,by physically harming them or poisoning\N them to fabricate serious illnesses.
+Dialogue: 0,0:19:11.43,0:19:15.63,Default,Takao,0000,0000,0000,,Then, they put on the act of a tragic heroine.
+Dialogue: 0,0:19:13.99,0:19:15.63,Flashback,Soichiro,0000,0000,0000,,Mom.
+Dialogue: 0,0:19:15.63,0:19:19.21,Default,Takao,0000,0000,0000,,All so that others will see them\Nas the courageous mother
+Dialogue: 0,0:19:19.21,0:19:22.74,Default,Takao,0000,0000,0000,,who diligently cares for her darling son.
+Dialogue: 0,0:19:23.27,0:19:24.73,Default,Momoka,0000,0000,0000,,You're wrong. I'm not—
+Dialogue: 0,0:19:24.73,0:19:28.73,Default,Takao,0000,0000,0000,,You caused the hypervitaminosis A\N on purpose, too.
+Dialogue: 0,0:19:29.54,0:19:33.69,Default,Takao,0000,0000,0000,,You were upset when I found out \Nand sued me to get revenge.
+Dialogue: 0,0:19:37.49,0:19:41.39,Default,Takao,0000,0000,0000,,It's no wonder we couldn't find \Nany traces of poison in his body.
+Dialogue: 0,0:19:41.39,0:19:43.60,Default,Takao,0000,0000,0000,,It was just juice, after all.
+Dialogue: 0,0:19:43.91,0:19:48.40,Default,Takao,0000,0000,0000,,But for Suzuhara Soichiro, \Nit became a poison.
+Dialogue: 0,0:19:49.46,0:19:51.39,Default,Momoka,0000,0000,0000,,D-Do you have any proof?
+Dialogue: 0,0:19:51.39,0:19:54.65,Default,Takao,0000,0000,0000,,I'm sure we'll find it\Nif we search your house.
+Dialogue: 0,0:19:54.65,0:19:55.72,Default,Momoka,0000,0000,0000,,Huh?
+Dialogue: 0,0:19:56.34,0:20:00.18,Default,Takao,0000,0000,0000,,The syringe with traces of grapefruit in it.
+Dialogue: 0,0:20:03.87,0:20:05.81,Default,Takao,0000,0000,0000,,Kotori, call the police.
+Dialogue: 0,0:20:05.81,0:20:07.12,Default,Yu,0000,0000,0000,,Uh, right.
+Dialogue: 0,0:20:07.12,0:20:08.31,Default,Momoka,0000,0000,0000,,Hey, hold on.
+Dialogue: 0,0:20:08.31,0:20:11.02,Default,Momoka,0000,0000,0000,,Don't call the police. I'll apologize!
+Dialogue: 0,0:20:11.02,0:20:13.98,Default,Momoka,0000,0000,0000,,I'll retract my legal complaint, \Nso don't involve the police—
+Dialogue: 0,0:20:12.44,0:20:13.98,Top,Takao,0000,0000,0000,,That's enough!
+Dialogue: 0,0:20:15.19,0:20:17.98,Default,Takao,0000,0000,0000,,What you did was pure child abuse.
+Dialogue: 0,0:20:18.50,0:20:24.68,Default,Takao,0000,0000,0000,,You misused your knowledge as a nurse \Nto carry out a meticulous and harmful plan.
+Dialogue: 0,0:20:25.25,0:20:27.00,Default,Takao,0000,0000,0000,,You're a criminal.
+Dialogue: 0,0:20:37.63,0:20:40.13,Default,Text,0000,0000,0000,,{\an7\bord0\shad0\fnArial\fs20\fscx85\c&H070503&\b1\blur0.3\fax-0.38\pos(466.29,363.43)\frz145.6}\h\h\h[Emergency Department Directors Meeting]\N\h\hNovember 19th, 2024 18:00\N\hAgenda: "Abolishing the Department of Investigative Pathology"
+Dialogue: 0,0:20:38.35,0:20:42.90,Default,Takao,0000,0000,0000,,Now then, Uncle. What's happening with \Nthe Department of Investigative Pathology?
+Dialogue: 0,0:20:43.32,0:20:47.52,Default,Owashi,0000,0000,0000,,Well, I suppose if the lawsuit \Nwas illegitimate to begin with...
+Dialogue: 0,0:20:47.52,0:20:50.27,Default,Owashi,0000,0000,0000,,The motion should be rejected.
+Dialogue: 0,0:20:52.96,0:20:54.02,Default,Mazuru,0000,0000,0000,,Takao!
+Dialogue: 0,0:20:54.87,0:20:58.50,Default,Owashi,0000,0000,0000,,Of course, this meeting no longer \Nholds any meaning, either.
+Dialogue: 0,0:21:01.55,0:21:04.61,Default,Owashi,0000,0000,0000,,The Department of Investigative Pathology \Nwill continue as normal.
+Dialogue: 0,0:21:09.61,0:21:12.58,Default,Mai,0000,0000,0000,,To solving the case...
+Dialogue: 0,0:21:12.58,0:21:14.59,Default,Mai/Yu,0000,0000,0000,,Cheers!
+Dialogue: 0,0:21:15.98,0:21:19.57,Default,Mai,0000,0000,0000,,You were so cool today, Dr. Takao, like always.
+Dialogue: 0,0:21:20.27,0:21:21.55,Default,Takao,0000,0000,0000,,Naturally.
+Dialogue: 0,0:21:21.87,0:21:23.83,Default,Mai,0000,0000,0000,,And now that Investigative Pathology is safe,
+Dialogue: 0,0:21:23.83,0:21:27.46,Default,Mai,0000,0000,0000,,Dr. Kotori doesn't have to go back \Nto the university hospital.
+Dialogue: 0,0:21:29.01,0:21:30.31,Default,Mai,0000,0000,0000,,What's wrong?
+Dialogue: 0,0:21:31.04,0:21:34.29,Default,Yu,0000,0000,0000,,I wonder how Soichiro-kun's doing.
+Dialogue: 0,0:21:35.33,0:21:39.15,Default,Mai,0000,0000,0000,,I heard the divorced father's taking him in.
+Dialogue: 0,0:21:39.15,0:21:40.44,Default,Yu,0000,0000,0000,,I see.
+Dialogue: 0,0:21:42.09,0:21:47.58,Default,Takao,0000,0000,0000,,If we'd left things as they were, \Nit might've been too late for him.
+Dialogue: 0,0:21:48.30,0:21:52.28,Default,Takao,0000,0000,0000,,We did all we could as doctors.
+Dialogue: 0,0:21:52.28,0:21:53.54,Default,Yu,0000,0000,0000,,You're right.
+Dialogue: 0,0:21:54.29,0:21:55.29,Default,Text,0000,0000,0000,,{\fad(250,0)\an8\fay-0.07\fs14\bord0\shad0\blur0.3\fnTimes New Roman\pos(500,50)\frx0\fry18}Mail
+Dialogue: 0,0:21:54.29,0:21:55.29,Default,Text,0000,0000,0000,,{\fad(250,0)\an8\fay-0.11\fs14\bord0\shad0\blur0.3\fnTimes New Roman\frx0\fry18\pos(459,109)}You have a new message
+Dialogue: 0,0:21:54.29,0:21:55.29,Default,Text,0000,0000,0000,,{\fad(250,0)\an8\fay-0.12\fs10\bord0\shad0\blur0.3\fnTimes New Roman\frx0\fry18\pos(410,157.71)\c&HBEA39E&}Open
+Dialogue: 0,0:21:54.29,0:21:55.29,Default,Text,0000,0000,0000,,{\fad(250,0)\an8\fay-0.12\fs10\bord0\shad0\blur0.3\fnTimes New Roman\frx0\fry18\c&HBEA39E&\pos(489,148)}Close
+Dialogue: 0,0:21:56.35,0:22:00.26,Default,Mai,0000,0000,0000,,Oh, by the way, when are you\N buying me a new bike?
+Dialogue: 0,0:22:01.20,0:22:04.14,Default,Yu,0000,0000,0000,,If I have to buy you a bike, too...
+Dialogue: 0,0:22:04.14,0:22:05.31,Default,Mai,0000,0000,0000,,You do.
+Dialogue: 0,0:22:05.31,0:22:07.46,Default,Yu,0000,0000,0000,,I'll have to take out two loans...
+Dialogue: 0,0:22:06.89,0:22:10.31,Default,Text,0000,0000,0000,,{\bord0\shad0\blur0.3\b1\an8\fay0.04\fs24\fscx90\c&H171819&\pos(40.57,93.14)\frx2\fry16}Blood\N\hPressure
+Dialogue: 0,0:22:06.89,0:22:10.31,Default,Text,0000,0000,0000,,{\bord0\shad0\blur0.3\b1\an8\fay-0.01\fs27\fscx90\c&H171819&\frx2\fry16\pos(104.57,218.29)}Temp
+Dialogue: 0,0:22:06.89,0:22:10.31,Default,Text,0000,0000,0000,,{\bord0\shad0\blur0.3\b1\an8\fay0.04\fs24\fscx90\c&H171819&\frx2\fry16\pos(225.71,101.14)}Pulse
+Dialogue: 0,0:22:06.89,0:22:10.31,Default,Text,0000,0000,0000,,{\bord0\shad0\blur0.3\b1\an8\fay0.04\fs22\fscx80\c&H171819&\frx2\fry16\pos(349.14,102.86)}(reg)
+Dialogue: 0,0:22:06.89,0:22:10.31,Default,Text,0000,0000,0000,,{\bord0\shad0\blur0.3\b1\an8\fay0.04\fs21\fscx75\c&H171819&\frx2\fry16\pos(426.86,107)}Height
+Dialogue: 0,0:22:06.89,0:22:10.31,Default,Text,0000,0000,0000,,{\bord0\shad0\blur0.3\b1\an8\fay0.04\fs20\fscx70\c&H171819&\frx2\fry16\pos(553.14,112)}Weight
+Dialogue: 0,0:22:07.46,0:22:08.38,Default,Mai,0000,0000,0000,,You will.
+Dialogue: 0,0:22:08.85,0:22:10.07,Top,Yu,0000,0000,0000,,Hey, wait a second.
+Dialogue: 1,0:22:10.07,0:22:12.49,Top,Yu,0000,0000,0000,,Shouldn't Dr. Takao be \Nreimbursing you for the bike?
+Dialogue: 0,0:22:10.31,0:22:12.98,Default,Text,0000,0000,0000,,{\bord0\shad0\q2\fax0.02\b1\blur0.8\fs44\c&H32251B&\frz355.2\frx0\fry350\pos(270.85,54.85)}regular bone marrow examination
+Dialogue: 0,0:22:10.31,0:22:12.98,Default,Text,0000,0000,0000,,{\bord0\shad0\q2\fax0.05\b1\blur0.4\fs42\c&H32251B&\frz349.8\pos(260.86,323.43)\frx0\fry358}detected recurrence of leukemia
+Dialogue: 1,0:22:12.49,0:22:14.82,Top,Mai,0000,0000,0000,,No. Dr. Takao destroyed \Nthe bike saving {\i1}you{\i0}.
+Dialogue: 0,0:22:12.98,0:22:15.98,Default,Text,0000,0000,0000,,{\fnArial\b1\fs60\bord0\fax-0.11\shad0\blur0.3\frz7.138\frx2\fry28\c&H170F0C&\pos(324,332.57)}Miki Kenta
+Dialogue: 0,0:22:12.98,0:22:15.98,Default,Text,0000,0000,0000,,{\fnArial\fs20\bord0\fax-0.11\shad0\blur0.3\fscx70\frx2\fry28\c&H170F0C&\pos(604,280.57)\frz3.783}years\Nold
+Dialogue: 0,0:22:22.16,0:22:23.45,Default,Takao,0000,0000,0000,,Kenta...
+
+ 

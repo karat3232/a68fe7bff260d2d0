@@ -1,0 +1,93 @@
+[Script Info]
+Title: English (US)
+Original Script: aniplex  [http://www.crunchyroll.com/user/aniplex]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H82000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H82000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H82000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Top Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H82000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Overlap,Trebuchet MS,24,&H00E0F5F8,&H000000FF,&H003A3A3A,&H822F2F30,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00EAEAEC,&H000000FF,&H00494747,&H82454545,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback Top,Trebuchet MS,24,&H00EAEAEC,&H000000FF,&H00494747,&H82454545,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback Italics,Trebuchet MS,24,&H00EAEAEC,&H000000FF,&H00494747,&H82454545,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:03.48,Default,Text,0000,0000,0000,,{\fad(0,500)\fnTimes New Roman\fs22\b1\fscx90\shad0\blur1\bord1\c&HF1EFED&\pos(320,310)\3c&H1A1716&}19th November (Tuesday) 18:20
+Dialogue: 0,0:00:06.07,0:00:13.07,Default,Text,0000,0000,0000,,{\fad(500,500)\bord0.7\blur0.4\shad0\fs12\pos(320,315)\3c&H111510&}This anime is a work of fiction and has no relation to any actual person or organization. The medical\Nprocedures and equipment used in the show may vary from what is used to treat individual symptoms.
+Dialogue: 0,0:00:24.25,0:00:26.26,Default,Text,0000,0000,0000,,{\an7\bord0\shad0\fnArial\fs20\fscx85\c&H070503&\b1\blur0.3\fax-0.38\pos(466.29,363.43)\frz145.6}\h\h\h[Emergency Department Directors Meeting]\N\h\hNovember 19th, 2024 18:00\N\hAgenda: "Abolishing the Department of Investigative Pathology"
+Dialogue: 0,0:00:37.39,0:00:41.27,Default,Text,0000,0000,0000,,{\fad(0,300)\fnTimes New Roman\fscy180\bord0\shad0\b1\blur0.3\c&H000103&\t(\fscx103\fscy183)\move(320,90,320,87)}Ameku M.D.: Doctor Detective
+Dialogue: 0,0:02:00.02,0:02:03.02,Default,Text,0000,0000,0000,,{\fnArial Black\an8\fax0.07\fs7\blur0.35\bord0\shad0\fay0.035\fscx85\frz352.9\frx3\fry6\4a&H00&\4c&HFEFBEE&\c&HFEFBEE&\3c&HB2988D&\pos(124,99)}Tenikai General Hospital
+Dialogue: 0,0:02:00.02,0:02:03.02,Default,Text,0000,0000,0000,,{\fnTimes New Roman\fs22\b1\fscx90\shad0\blur1\bord1\c&HF1EFED&\pos(320,310)\3c&H1A1716&}18th November (Monday) 08:35
+Dialogue: 0,0:02:06.52,0:02:08.52,Default,Text,0000,0000,0000,,{\an7\bord0\shad0\fs12\fax0.3\blur0.3\fscx80\c&H555856&\pos(284.57,12)\frz345.9}Subject: [Important] Notice of Emergency Department Directors Meeting (September 18th)
+Dialogue: 0,0:02:06.52,0:02:08.52,Default,Text,0000,0000,0000,,{\an7\bord0\shad0\fs12\fax0.3\blur0.3\fscx80\c&H555856&\frz345.9\pos(352.57,60)}To all hospital department directors
+Dialogue: 0,0:02:06.52,0:02:08.52,Default,Text,0000,0000,0000,,{\an7\bord0\shad0\fs12\fax0.3\blur0.3\fscx80\c&H555856&\frz345.9\pos(419.43,98.86)}This is Ameku (Mazuru) from admin.
+Dialogue: 0,0:02:06.52,0:02:08.52,Default,Text,0000,0000,0000,,{\an7\bord0\shad0\fs12\fax0.3\blur0.3\fscx80\c&H555856&\frz345.9\pos(287.43,83.43)}In accordance to the request of the hospital director, an emergency department directors\N\hmeeting will be held according to the guidelines below.
+Dialogue: 0,0:02:06.52,0:02:08.52,Default,Text,0000,0000,0000,,{\an7\bord0\shad0\fs12\fax0.3\blur0.3\fscx80\c&H555856&\frz345.9\pos(285.86,146.29)}Please make sure to adjust your schedule to attend.
+Dialogue: 0,0:02:06.52,0:02:08.52,Default,Text,0000,0000,0000,,{\an7\bord0\shad0\fs13\fax0.3\blur0.3\fscx80\c&H555856&\frz345.9\pos(452,216)}* Meeting Details\N\h\h\h[Time] November 19th (Tues) at 18:00\N\h\h\h\h[Place] 4F Meeting Room\N\h\h\h\h\h[Agenda] Possible abolishment of \N\h\h\h\h\h\hthe Department of Investigative Pathology.
+Dialogue: 0,0:02:08.52,0:02:10.53,Default,Text,0000,0000,0000,,{\an7\bord0\shad0\fs34\blur0.3\fay0.06\fscx95\c&H271929&\b1\pos(285,52)\fry6}[Place] 4F Meeting Room
+Dialogue: 0,0:02:08.52,0:02:10.53,Default,Text,0000,0000,0000,,{\an7\bord0\shad0\fs32\blur0.3\fscx95\c&H271929&\fay0.01\pos(60,230)\b1\frx0\fry6}[Agenda] Possible abolishment of the \NDepartment of Investigative Pathology.
+Dialogue: 0,0:03:19.01,0:03:21.26,Default,Text,0000,0000,0000,,{\an8\bord0\shad0\fs11\blur0.3\c&H6B483D&\fax-0.31\frz69.87\move(104,264,106,268)\t(\fscx101\fscy101)}Medical\N{\fay-0.02}Notebook\h
+Dialogue: 0,0:03:19.01,0:03:21.26,Default,Text,0000,0000,0000,,{\an7\bord0\shad0\fs14\fax-0.5\fay0.55\fnGeorgia\fscx95\b1\blur0.3\c&HFFFAFE&\t(\fscx96\fscy101)\frz32.98\frx4\fry10\move(262.4,138.13,264.4,140.13)}Blue
+Dialogue: 0,0:03:19.01,0:03:21.26,Default,Text,0000,0000,0000,,{\an7\bord0\shad0\fs16\fax-0.5\fay-0.02\fnGeorgia\fscx95\b1\blur0.3\c&HFFFAFE&\t(\fscx96\fscy101)\frz32.98\frx4\fry10\move(296,133.87,299,135.87)}berries
+Dialogue: 0,0:03:19.01,0:03:21.26,Default,Text,0000,0000,0000,,{\an7\bord0\shad0\fs10\fax-0.5\fay0.55\fnGeorgia\fscx95\b1\blur0.3\c&HFFFAFE&\t(\fscx96\fscy101)\frz32.98\frx4\fry10\move(256,176,258,178)}Strong
+Dialogue: 0,0:03:19.01,0:03:21.26,Default,Text,0000,0000,0000,,{\an7\bord0\shad0\fs10\fax-0.5\fay0.08\fnGeorgia\fscx95\b1\blur0.3\c&HFFFAFE&\t(\fscx96\fscy101)\frz32.98\frx4\fry10\move(290.67,174.2,294.67,176.8)}Flavor
+Dialogue: 0,0:03:19.01,0:03:21.26,Default,Text,0000,0000,0000,,{\an7\bord1.5\shad0\fs6.5\fax-0.4\fay0.55\fnGeorgia\fscx95\b1\blur0.3\c&H5A565B&\t(\fscx96\fscy101)\frx4\fry10\3c&HF8FBFB&\frz28.35\move(159.47,117.33,161.47,119.33)}When you want to refresh a tired brain
+Dialogue: 0,0:03:40.03,0:03:42.53,Default,Text,0000,0000,0000,,{\bord2.6\shad0\an8\fs14\3c&H8C2717&\frz359.1\pos(325.71,140.57)}Tenikai General Hospital
+Dialogue: 0,0:03:40.03,0:03:42.53,Default,Text,0000,0000,0000,,{\bord0\fnArial\shad0\an8\fs9\3c&H8C2717&\frz359.1\c&H1B1E1A&\pos(350,176)}Pediatric Department Director
+Dialogue: 0,0:03:40.03,0:03:42.53,Default,Text,0000,0000,0000,,{\bord0\fnArial\shad0\an8\fs16\3c&H8C2717&\frz359.1\c&H1B1E1A&\pos(358.29,233.71)}Kumakawa Daijiro
+Dialogue: 0,0:04:15.07,0:04:18.20,Default,Text,0000,0000,0000,,{\b1\bord0\shad0\blur0.3\fax0.27\fs13\c&H2C2B2D&\frz31.32\pos(111.43,174.29)}Carbamazepine
+Dialogue: 0,0:04:15.07,0:04:18.20,Default,Text,0000,0000,0000,,{\b1\bord0\shad0\blur0.3\fax0.27\fs13\c&H2C2B2D&\frz31.32\pos(28.57,101.71)}Carbamazepine
+Dialogue: 0,0:04:15.07,0:04:18.20,Default,Text,0000,0000,0000,,{\b1\bord0\shad0\blur0.3\fax0.29\fs13\c&H2C2B2D&\pos(142.29,41.14)\frz29.63}Carbamazepine
+Dialogue: 0,0:04:15.07,0:04:18.20,Default,Text,0000,0000,0000,,{\b1\bord0\shad0\blur0.3\fax0.32\fs13\c&H2C2B2D&\frz29.63\pos(225.15,113.71)}Carbamazepine
+Dialogue: 0,0:04:15.07,0:04:18.20,Default,Text,0000,0000,0000,,{\b1\bord0\shad0\blur0.3\fax0.27\fs13\c&H2C2B2D&\pos(199.43,255.43)\frz30.46}Carbamazepine
+Dialogue: 0,0:04:15.07,0:04:18.20,Default,Text,0000,0000,0000,,{\b1\bord0\shad0\blur0.3\fax0.27\fs13\c&H2C2B2D&\frz30.46\pos(315.43,189.14)}Carbamazepine
+Dialogue: 0,0:04:15.07,0:04:18.20,Default,Text,0000,0000,0000,,{\b1\bord0\shad0\blur0.3\fax0.27\fs15\c&H2C2B2D&\frz26.55\pos(500.58,83.43)}Carbamazepine
+Dialogue: 0,0:04:15.07,0:04:18.20,Default,Text,0000,0000,0000,,{\b1\bord0\shad0\blur0.3\fax0.21\fs15\c&H2C2B2D&\pos(600.57,194.29)\frz30.46}Carbamazepine
+Dialogue: 0,0:08:42.42,0:08:45.42,Default,Text,0000,0000,0000,,{\fnArial Black\an8\fax0.07\fs6\blur0.35\bord0\shad0\fay0.035\fscx85\frz351.9\frx3\fry6\4a&H00&\4c&HFEFBEE&\c&HFEFBEE&\3c&HB2988D&\pos(197,65.4)}Tenikai General Hospital
+Dialogue: 0,0:08:42.42,0:08:45.42,Default,Text,0000,0000,0000,,{\fnTimes New Roman\fs22\b1\fscx90\shad0\blur1\bord1\\c&HF1EFED&\pos(320,310)\3c&H1A1716&}19th November (Tuesday) 09:15
+Dialogue: 0,0:08:45.42,0:08:46.92,Default,Text,0000,0000,0000,,{\pos(151,170)\fax-0.06\bord0\shad0\b1\blur0.3\fs12\frz68.83}Call
+Dialogue: 0,0:09:10.90,0:09:17.16,Default,Text,0000,0000,0000,,{\an7\bord0\shad0\fs10\c&H7D796E&\fax0.2\pos(204,45)\frz25.58}Pediatric Department\N\hExtension 01
+Dialogue: 0,0:09:10.90,0:09:17.16,Default,Text,0000,0000,0000,,{\an7\bord0\shad0\fs10\c&H7D796E&\fax0.2\frz25.58\pos(270.29,73.14)}Connected
+Dialogue: 0,0:13:34.04,0:13:37.05,Default,Text,0000,0000,0000,,{\fnTimes New Roman\fscy180\bord0\shad0\fs18\b1\blur0.3\c&H000103&\pos(174.86,42.29)}Ameku M.D.: Doctor Detective
+Dialogue: 0,0:13:37.05,0:13:40.59,Default,Text,0000,0000,0000,,{\fnTimes New Roman\fs22\b1\fscx90\shad0\blur1\bord1\c&HF1EFED&\pos(320,310)\3c&H1A1716&}19th November (Tuesday) 18:18
+Dialogue: 0,0:13:55.61,0:13:57.86,Default,Text,0000,0000,0000,,{\an7\bord0\shad0\fnArial\fs20\fscx85\c&H070503&\b1\blur0.3\fax-0.38\pos(466.29,363.43)\frz145.6}\h\h\h[Emergency Department Directors Meeting]\N\h\hNovember 19th, 2024 18:00\N\hAgenda: "Abolishing the Department of Investigative Pathology"
+Dialogue: 0,0:16:50.74,0:16:55.12,Default,Text,0000,0000,0000,,{\b1\bord0\shad0\blur0.3\fax0.27\fs13\c&H2C2B2D&\frz31.32\pos(111.43,174.29)}Carbamazepine
+Dialogue: 0,0:16:50.74,0:16:55.12,Default,Text,0000,0000,0000,,{\b1\bord0\shad0\blur0.3\fax0.27\fs13\c&H2C2B2D&\frz31.32\pos(28.57,101.71)}Carbamazepine
+Dialogue: 0,0:16:50.74,0:16:55.12,Default,Text,0000,0000,0000,,{\b1\bord0\shad0\blur0.3\fax0.29\fs13\c&H2C2B2D&\pos(142.29,41.14)\frz29.63}Carbamazepine
+Dialogue: 0,0:16:50.74,0:16:55.12,Default,Text,0000,0000,0000,,{\b1\bord0\shad0\blur0.3\fax0.32\fs13\c&H2C2B2D&\frz29.63\pos(225.15,113.71)}Carbamazepine
+Dialogue: 0,0:16:50.74,0:16:55.12,Default,Text,0000,0000,0000,,{\b1\bord0\shad0\blur0.3\fax0.27\fs13\c&H2C2B2D&\pos(199.43,255.43)\frz30.46}Carbamazepine
+Dialogue: 0,0:16:50.74,0:16:55.12,Default,Text,0000,0000,0000,,{\b1\bord0\shad0\blur0.3\fax0.27\fs13\c&H2C2B2D&\frz30.46\pos(315.43,189.14)}Carbamazepine
+Dialogue: 0,0:16:50.74,0:16:55.12,Default,Text,0000,0000,0000,,{\b1\bord0\shad0\blur0.3\fax0.27\fs15\c&H2C2B2D&\frz26.55\pos(500.58,83.43)}Carbamazepine
+Dialogue: 0,0:16:50.74,0:16:55.12,Default,Text,0000,0000,0000,,{\b1\bord0\shad0\blur0.3\fax0.21\fs15\c&H2C2B2D&\pos(600.57,194.29)\frz30.46}Carbamazepine
+Dialogue: 0,0:20:37.63,0:20:40.13,Default,Text,0000,0000,0000,,{\an7\bord0\shad0\fnArial\fs20\fscx85\c&H070503&\b1\blur0.3\fax-0.38\pos(466.29,363.43)\frz145.6}\h\h\h[Emergency Department Directors Meeting]\N\h\hNovember 19th, 2024 18:00\N\hAgenda: "Abolishing the Department of Investigative Pathology"
+Dialogue: 0,0:21:54.29,0:21:55.29,Default,Text,0000,0000,0000,,{\fad(250,0)\an8\fay-0.07\fs14\bord0\shad0\blur0.3\fnTimes New Roman\pos(500,50)\frx0\fry18}Mail
+Dialogue: 0,0:21:54.29,0:21:55.29,Default,Text,0000,0000,0000,,{\fad(250,0)\an8\fay-0.11\fs14\bord0\shad0\blur0.3\fnTimes New Roman\frx0\fry18\pos(459,109)}You have a new message
+Dialogue: 0,0:21:54.29,0:21:55.29,Default,Text,0000,0000,0000,,{\fad(250,0)\an8\fay-0.12\fs10\bord0\shad0\blur0.3\fnTimes New Roman\frx0\fry18\pos(410,157.71)\c&HBEA39E&}Open
+Dialogue: 0,0:21:54.29,0:21:55.29,Default,Text,0000,0000,0000,,{\fad(250,0)\an8\fay-0.12\fs10\bord0\shad0\blur0.3\fnTimes New Roman\frx0\fry18\c&HBEA39E&\pos(489,148)}Close
+Dialogue: 0,0:22:06.89,0:22:10.31,Default,Text,0000,0000,0000,,{\bord0\shad0\blur0.3\b1\an8\fay0.04\fs24\fscx90\c&H171819&\pos(40.57,93.14)\frx2\fry16}Blood\N\hPressure
+Dialogue: 0,0:22:06.89,0:22:10.31,Default,Text,0000,0000,0000,,{\bord0\shad0\blur0.3\b1\an8\fay-0.01\fs27\fscx90\c&H171819&\frx2\fry16\pos(104.57,218.29)}Temp
+Dialogue: 0,0:22:06.89,0:22:10.31,Default,Text,0000,0000,0000,,{\bord0\shad0\blur0.3\b1\an8\fay0.04\fs24\fscx90\c&H171819&\frx2\fry16\pos(225.71,101.14)}Pulse
+Dialogue: 0,0:22:06.89,0:22:10.31,Default,Text,0000,0000,0000,,{\bord0\shad0\blur0.3\b1\an8\fay0.04\fs22\fscx80\c&H171819&\frx2\fry16\pos(349.14,102.86)}(reg)
+Dialogue: 0,0:22:06.89,0:22:10.31,Default,Text,0000,0000,0000,,{\bord0\shad0\blur0.3\b1\an8\fay0.04\fs21\fscx75\c&H171819&\frx2\fry16\pos(426.86,107)}Height
+Dialogue: 0,0:22:06.89,0:22:10.31,Default,Text,0000,0000,0000,,{\bord0\shad0\blur0.3\b1\an8\fay0.04\fs20\fscx70\c&H171819&\frx2\fry16\pos(553.14,112)}Weight
+Dialogue: 0,0:22:10.31,0:22:12.98,Default,Text,0000,0000,0000,,{\bord0\shad0\q2\fax0.02\b1\blur0.8\fs44\c&H32251B&\frz355.2\frx0\fry350\pos(270.85,54.85)}regular bone marrow examination
+Dialogue: 0,0:22:10.31,0:22:12.98,Default,Text,0000,0000,0000,,{\bord0\shad0\q2\fax0.05\b1\blur0.4\fs42\c&H32251B&\frz349.8\pos(260.86,323.43)\frx0\fry358}detected recurrence of leukemia
+Dialogue: 0,0:22:12.98,0:22:15.98,Default,Text,0000,0000,0000,,{\fnArial\b1\fs60\bord0\fax-0.11\shad0\blur0.3\frz7.138\frx2\fry28\c&H170F0C&\pos(324,332.57)}Miki Kenta
+Dialogue: 0,0:22:12.98,0:22:15.98,Default,Text,0000,0000,0000,,{\fnArial\fs20\bord0\fax-0.11\shad0\blur0.3\fscx70\frx2\fry28\c&H170F0C&\pos(604,280.57)\frz3.783}years\Nold
+
+ 
